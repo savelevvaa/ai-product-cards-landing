@@ -19,7 +19,7 @@
           <span>AI Product Cards</span>
         </a>
 
-        <nav class="site-nav" aria-label="Основная навигация">
+        <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
           <a href="#product">Продукт</a>
           <a href="#work">Примеры</a>
           <a href="#process">Процесс</a>
@@ -27,23 +27,38 @@
           <a href="#faq">FAQs</a>
         </nav>
 
-        <a class="header-action" href="#contact">Обсудить проект</a>
+        <div class="header-socials" aria-label="Связаться в мессенджере">
+          <button class="nav-toggle" type="button" aria-label="Открыть навигацию" aria-controls="site-nav" aria-expanded="false" data-nav-toggle>
+            <span></span>
+            <span></span>
+          </button>
+          <a class="header-social" href="https://t.me/" target="_blank" rel="noreferrer" aria-label="Написать в Telegram">
+            <img src="./assets/icons/tg.svg" alt="" aria-hidden="true" />
+          </a>
+          <a class="header-social" href="https://wa.me/" target="_blank" rel="noreferrer" aria-label="Написать в WhatsApp">
+            <img src="./assets/icons/wa.svg" alt="" aria-hidden="true" />
+          </a>
+          <a class="header-social" href="https://max.ru/" target="_blank" rel="noreferrer" aria-label="Написать в Max">
+            <img src="./assets/icons/max.svg" alt="" aria-hidden="true" />
+          </a>
+          <a class="header-phone" href="#contact" aria-label="Перейти к способам связи">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.28-.28.68-.37 1.04-.25 1.14.37 2.36.57 3.55.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.61 21 3 13.39 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.19.2 2.41.57 3.55.11.36.03.76-.26 1.04l-2.19 2.2Z" />
+            </svg>
+          </a>
+        </div>
       </header>
 
       <main id="top">
         <section class="hero">
           <div class="hero-shell">
             <div class="hero-copy reveal">
-              <div class="hero-brand">
-                <span class="brand-mark"></span>
-                <span>AI Product Cards</span>
-              </div>
-
-              <p class="hero-kicker">AI-визуал для Wildberries, Ozon и Яндекс Маркета</p>
-              <h1>Карточки товаров, которые выглядят как бренд, а работают как продажи</h1>
+              <p class="hero-kicker">AI-карточки товаров для Wildberries, Ozon и Яндекс Маркета</p>
+              <h1>Обложки, фото на моделях, и инфографика для карточек товара</h1>
               <p class="hero-lead">
-                Генерирую обложки, инфографику и визуальные серии для маркетплейсов:
-                от идеи и стиля до готового набора изображений под загрузку.
+                Помогаем селлерам быстро улучшить визуал карточки: реалистичные AI-фото товара,
+                цепляющее главное фото, инфографику, размерную сетку и lifestyle-кадры.
+                Больше никаких фотосъемок, достаточно прислать ссылку на карточку или фото товара.
               </p>
 
               <div class="hero-actions">
@@ -54,15 +69,15 @@
               <div class="hero-proof" aria-label="Ключевые показатели">
                 <div>
                   <strong>48 ч</strong>
-                  <span>первый пакет визуалов</span>
+                  <span>первые результаты</span>
                 </div>
                 <div>
                   <strong>7+</strong>
                   <span>кадров на одну карточку</span>
                 </div>
                 <div>
-                  <strong>3D + AI</strong>
-                  <span>без дорогой пересъемки</span>
+                  <strong>3</strong>
+                  <span>правки включены</span>
                 </div>
               </div>
             </div>
@@ -89,7 +104,7 @@
           </div>
         </section>
 
-        <section class="marquee" aria-label="Что входит в работу" data-header-trigger>
+        <section class="marquee" aria-label="Что входит в работу">
           <div class="marquee-track">
             <div class="marquee-group">
               <span>Комплексный пакет</span>
@@ -107,105 +122,6 @@
               <span>Размерная сетка</span>
               <span>Lifestyle-фото</span>
             </div>
-          </div>
-        </section>
-
-        <section class="section marketplace-intro">
-          <div class="marketplace-intro-panel reveal">
-            <p class="marketplace-intro-badge">Для селлеров Wildberries, Ozon, Яндекс Маркета</p>
-            <h2>Твоя карточка будет выделяться в выдаче маркетплейса</h2>
-            <p class="marketplace-intro-lead">
-              AI-фотосессии, инфографика и дизайн слайдов для карточек товаров.
-              Без студии и модели — просто отправь фото в WhatsApp
-            </p>
-
-            <div class="marketplace-intro-actions">
-              <a class="button button-primary" href="https://wa.me/" target="_blank" rel="noreferrer">Написать в WhatsApp</a>
-              <a class="button button-secondary" href="https://t.me/" target="_blank" rel="noreferrer">Написать в Telegram</a>
-            </div>
-
-            <div class="marketplace-intro-proof" aria-label="Преимущества сервиса">
-              <span>Работаем с 2023</span>
-              <span>500+ карточек улучшили</span>
-              <span>Результат за 2-5 дней</span>
-            </div>
-          </div>
-        </section>
-
-        <section class="section intro-grid" id="numbers">
-          <div class="section-heading reveal">
-            <p class="eyebrow">Не просто красивые картинки</p>
-            <h2>Собираю визуальную упаковку под поведение покупателя в выдаче</h2>
-          </div>
-
-          <div class="metrics-grid">
-            <article class="metric-card reveal">
-              <span class="metric-value">+27%</span>
-              <p>средний рост кликабельности главной карточки после обновления визуала</p>
-            </article>
-            <article class="metric-card reveal">
-              <span class="metric-value">-80%</span>
-              <p>меньше затрат на контент по сравнению с полной студийной съемкой</p>
-            </article>
-            <article class="metric-card reveal">
-              <span class="metric-value">12</span>
-              <p>готовых форматов: обложка, преимущества, состав, комплектация, сравнение</p>
-            </article>
-          </div>
-        </section>
-
-        <section class="section services-section" id="product">
-          <div class="section-heading reveal">
-            <h2>Что мы создаём для твоей карточки</h2>
-            <p class="section-lead">Можешь заказать как всё сразу, так и отдельные услуги</p>
-          </div>
-
-          <div class="services-grid">
-            <article class="service-card reveal">
-              <span class="service-index">01</span>
-              <h3>Комплексный пакет</h3>
-              <strong>Всё для визуального апгрейда карточки</strong>
-              <p>До 7 AI-фото на модели + обложка для CTR + размерная сетка + 1 слайд инфографики</p>
-            </article>
-
-            <article class="service-card reveal">
-              <span class="service-index">02</span>
-              <h3>Нейрофотосессия</h3>
-              <strong>Товар на модели без студии</strong>
-              <p>До 7 фото товара на модели: примерка, разные ракурсы, естественные позы</p>
-            </article>
-
-            <article class="service-card reveal">
-              <span class="service-index">03</span>
-              <h3>Обложка главного слайда</h3>
-              <strong>Цепляющее главное фото</strong>
-              <p>Дизайн обложки, которая привлекает внимание в поисковой выдаче</p>
-            </article>
-
-            <article class="service-card reveal">
-              <span class="service-index">04</span>
-              <h3>Инфографика</h3>
-              <strong>Преимущества товара наглядно</strong>
-              <p>1 слайд с ключевыми характеристиками, преимуществами или инструкцией</p>
-            </article>
-
-            <article class="service-card reveal">
-              <span class="service-index">05</span>
-              <h3>Размерная сетка</h3>
-              <strong>Понятные размеры = меньше возвратов</strong>
-              <p>Дизайн размерной сетки, которую легко прочитать</p>
-            </article>
-
-            <article class="service-card reveal">
-              <span class="service-index">06</span>
-              <h3>Фото не на модели</h3>
-              <strong>Lifestyle, композиция, атмосфера</strong>
-              <p>Фото товара в окружении, на фоне, в красивой сцене</p>
-            </article>
-          </div>
-
-          <div class="services-action reveal">
-            <a class="button button-primary" href="#contact">Обсудить проект</a>
           </div>
         </section>
 
@@ -286,6 +202,61 @@
             <div class="transformation-action reveal">
               <a class="button button-primary" href="#contact">Хочу так же</a>
             </div>
+          </div>
+        </section>
+
+        <section class="section services-section" id="product">
+          <div class="section-heading reveal">
+            <h2>Что мы создаём для твоей карточки</h2>
+            <p class="section-lead">Можешь заказать как всё сразу, так и отдельные услуги</p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card reveal">
+              <span class="service-index">01</span>
+              <h3>Комплексный пакет</h3>
+              <strong>Всё для визуального апгрейда карточки</strong>
+              <p>До 7 AI-фото на модели + обложка для CTR + размерная сетка + 1 слайд инфографики</p>
+            </article>
+
+            <article class="service-card reveal">
+              <span class="service-index">02</span>
+              <h3>Нейрофотосессия</h3>
+              <strong>Товар на модели без студии</strong>
+              <p>До 7 фото товара на модели: примерка, разные ракурсы, естественные позы</p>
+            </article>
+
+            <article class="service-card reveal">
+              <span class="service-index">03</span>
+              <h3>Обложка главного слайда</h3>
+              <strong>Цепляющее главное фото</strong>
+              <p>Дизайн обложки, которая привлекает внимание в поисковой выдаче</p>
+            </article>
+
+            <article class="service-card reveal">
+              <span class="service-index">04</span>
+              <h3>Инфографика</h3>
+              <strong>Преимущества товара наглядно</strong>
+              <p>1 слайд с ключевыми характеристиками, преимуществами или инструкцией</p>
+            </article>
+
+            <article class="service-card reveal">
+              <span class="service-index">05</span>
+              <h3>Размерная сетка</h3>
+              <strong>Понятные размеры = меньше возвратов</strong>
+              <p>Дизайн размерной сетки, которую легко прочитать</p>
+            </article>
+
+            <article class="service-card reveal">
+              <span class="service-index">06</span>
+              <h3>Фото не на модели</h3>
+              <strong>Lifestyle, композиция, атмосфера</strong>
+              <p>Фото товара в окружении, на фоне, в красивой сцене</p>
+            </article>
+          </div>
+
+          <div class="services-action reveal">
+            <a class="button button-primary" href="#contact">Обсудить проект</a>
           </div>
         </section>
 
@@ -435,21 +406,6 @@
 
           <div class="process-action reveal">
             <a class="button button-primary" href="#contact">Начать работу</a>
-          </div>
-        </section>
-
-        <section class="section split-feature">
-          <div class="feature-copy reveal">
-            <p class="eyebrow">Для быстрого запуска</p>
-            <h2>Можно начать даже с обычного фото товара на столе</h2>
-            <p>
-              Я превращаю исходники в чистую продуктовую подачу: исправляю фон,
-              добавляю окружение, показываю сценарий использования и выношу
-              ключевые преимущества в понятную визуальную систему.
-            </p>
-          </div>
-          <div class="feature-visual reveal">
-            <img src="./assets/images/feature-stack.png" alt="Набор карточек товара для маркетплейса" />
           </div>
         </section>
 
@@ -672,7 +628,7 @@
 
             <article class="faq-item reveal">
               <button class="faq-question" type="button" aria-expanded="false">
-                <span>В каком формате я получу файлы?</span>
+                <span>В каком формате будут готовые файлы?</span>
                 <i></i>
               </button>
               <div class="faq-answer">
@@ -717,19 +673,38 @@
           </div>
         </section>
 
-        <section class="section contact-section" id="contact">
-          <div class="final-cta-panel reveal">
-            <h2>Улучши визуал карточки за 3 дня</h2>
-            <p>
-              Отправь ссылку на свою карточку в WhatsApp или Telegram — обсудим, как можно улучшить визуал.
-              <strong>Без студии, без модели, без сложностей.</strong>
+        <section class="section marketplace-intro" id="contact">
+          <div class="marketplace-intro-panel reveal">
+            <p class="marketplace-intro-badge">Для селлеров Wildberries, Ozon, Яндекс Маркета</p>
+            <h2>Твоя карточка будет выделяться в выдаче маркетплейса</h2>
+            <p class="marketplace-intro-lead">
+              AI-фотосессии, инфографика и дизайн слайдов для карточек товаров.
+              Без студии и модели — просто отправь фото в удобный мессенджер
             </p>
-            <div class="contact-actions">
-              <a class="button button-primary" href="https://wa.me/" target="_blank" rel="noreferrer">Написать в WhatsApp</a>
-              <a class="button button-secondary" href="https://t.me/" target="_blank" rel="noreferrer">Написать в Telegram</a>
+
+            <div class="marketplace-intro-actions">
+              <a class="button button-primary messenger-button" href="https://t.me/" target="_blank" rel="noreferrer">
+                <img src="./assets/icons/tg.svg" alt="" aria-hidden="true" />
+                <span>Написать в Telegram</span>
+              </a>
+              <a class="button button-secondary messenger-button" href="https://wa.me/" target="_blank" rel="noreferrer">
+                <img src="./assets/icons/wa.svg" alt="" aria-hidden="true" />
+                <span>Написать в WhatsApp</span>
+              </a>
+              <a class="button button-secondary messenger-button" href="https://max.ru/" target="_blank" rel="noreferrer">
+                <img src="./assets/icons/max.svg" alt="" aria-hidden="true" />
+                <span>Написать в Max</span>
+              </a>
+            </div>
+
+            <div class="marketplace-intro-proof" aria-label="Преимущества сервиса">
+              <span>Работаем с 2025</span>
+              <span>100+ карточек улучшили</span>
+              <span>Результат за 2-5 дней</span>
             </div>
           </div>
         </section>
+
       </main>
 
       <footer class="site-footer">

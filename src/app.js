@@ -1,5 +1,6 @@
 const header = document.querySelector("[data-header]");
-const headerTrigger = document.querySelector("[data-header-trigger]");
+const siteNav = document.querySelector(".site-nav");
+const navToggle = document.querySelector("[data-nav-toggle]");
 const revealNodes = document.querySelectorAll(".reveal");
 const portfolioWindow = document.querySelector("[data-portfolio-window]");
 const portfolioCards = document.querySelectorAll(".portfolio-card");
@@ -11,16 +12,37 @@ const faqQuestions = document.querySelectorAll(".faq-question");
 const internalLinks = document.querySelectorAll('a[href^="#"]');
 
 const updateHeader = () => {
-  const shouldShowHeader = headerTrigger
-    ? headerTrigger.getBoundingClientRect().top <= 0
-    : window.scrollY > 18;
-
-  header?.classList.toggle("is-visible", shouldShowHeader);
   header?.classList.toggle("is-scrolled", window.scrollY > 18);
 };
 
 updateHeader();
 window.addEventListener("scroll", updateHeader, { passive: true });
+
+const closeMobileNav = () => {
+  siteNav?.classList.remove("is-open");
+  navToggle?.classList.remove("is-open");
+  navToggle?.setAttribute("aria-expanded", "false");
+};
+
+navToggle?.addEventListener("click", () => {
+  const shouldOpen = !siteNav?.classList.contains("is-open");
+
+  siteNav?.classList.toggle("is-open", shouldOpen);
+  navToggle.classList.toggle("is-open", shouldOpen);
+  navToggle.setAttribute("aria-expanded", String(shouldOpen));
+});
+
+document.addEventListener("click", (event) => {
+  if (!header?.contains(event.target)) {
+    closeMobileNav();
+  }
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    closeMobileNav();
+  }
+});
 
 let scrollAnimationFrame;
 
@@ -70,6 +92,7 @@ internalLinks.forEach((link) => {
     if (!hash || !target) return;
 
     event.preventDefault();
+    closeMobileNav();
     try {
       history.pushState(null, "", hash);
     } catch {
